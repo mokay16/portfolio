@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brian Mokaya — Software Developer & Graphics Designer</title>
+  <meta name="description" content="Brian Mokaya — Software Developer, Graphics Designer, Videographer & Photographer based in Nairobi, Kenya. Building creative digital experiences." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Page loader -->
+  <div class="loader" id="loader">
+    <div class="loader__text">
+      <span>B</span><span>R</span><span>I</span><span>A</span><span>N</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">Brian<span>.</span>Mokaya</a>
+      <nav class="nav__links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#contact" class="btn btn--small">Let's talk</a>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#work">Projects</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__grid"></div>
+      <div class="container hero__inner">
+        <p class="hero__name reveal-line"><span>Brian Mokaya</span></p>
+        <h1 class="hero__title">
+          <span class="hero__word"><span>Creative</span></span>
+          <span class="hero__photo">
+            <span class="hero__photo-glow"></span>
+            <img src="images/brian.png" alt="Brian Mokaya" />
+          </span>
+          <span class="hero__word accent"><span>Developer</span></span>
+        </h1>
+        <p class="hero__sub reveal-line"><span>Software developer &amp; graphics designer — crafting code, design, photography &amp; motion from Nairobi, Kenya.</span></p>
+        <div class="hero__cta reveal-line">
+          <a href="#work" class="btn">View my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Software Development</span><span>•</span>
+        <span>Graphics Design</span><span>•</span>
+        <span>3D Animation</span><span>•</span>
+        <span>Photography</span><span>•</span>
+        <span>Motion Graphics</span><span>•</span>
+        <span>Videography</span><span>•</span>
+        <span>Software Development</span><span>•</span>
+        <span>Graphics Design</span><span>•</span>
+        <span>3D Animation</span><span>•</span>
+        <span>Photography</span><span>•</span>
+        <span>Motion Graphics</span><span>•</span>
+        <span>Videography</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">(Services)</span>
+          <h2 class="section__title">What I can do<br />for you</h2>
+        </div>
+        <div class="services__list">
+          <article class="service reveal">
+            <span class="service__no">01</span>
+            <div class="service__body">
+              <h3>Software Development</h3>
+              <p>Full-stack web development — responsive frontends and robust backends using HTML, CSS, JavaScript, PHP, Python &amp; MySQL.</p>
+            </div>
+            <span class="service__arrow">↗</span>
+          </article>
+          <article class="service reveal">
+            <span class="service__no">02</span>
+            <div class="service__body">
+              <h3>Graphics Design</h3>
+              <p>Logos, branding, social media assets and print design crafted in Photoshop, Illustrator &amp; Canva.</p>
+            </div>
+            <span class="service__arrow">↗</span>
+          </article>
+          <article class="service reveal">
+            <span class="service__no">03</span>
+            <div class="service__body">
+              <h3>3D &amp; Motion Graphics</h3>
+              <p>3D animation and motion design with Blender, Cinema4D, Unreal Engine &amp; After Effects.</p>
+            </div>
+            <span class="service__arrow">↗</span>
+          </article>
+          <article class="service reveal">
+            <span class="service__no">04</span>
+            <div class="service__body">
+              <h3>Photo &amp; Videography</h3>
+              <p>Photography, videography and post-production editing with Premiere Pro, DaVinci Resolve &amp; Lightroom.</p>
+            </div>
+            <span class="service__arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__left reveal">
+          <span class="eyebrow">(About me)</span>
+          <p class="about__lead">
+            I'm a multi-talented creative bringing a unique blend of skills across
+            <em>software development</em>, <em>graphics design</em> and
+            <em>photography</em> to every project — building innovative solutions to real-world challenges.
+          </p>
+          <div class="about__contact">
+            <a href="mailto:brianmokha6591@gmail.com">brianmokha6591@gmail.com</a>
+            <a href="tel:+254719114662">+254 719 114 662</a>
+          </div>
+          <a href="#contact" class="btn">My story</a>
+        </div>
+        <div class="about__stats">
+          <div class="stat reveal">
+            <span class="stat__num" data-count="4">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Years of experience</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__num" data-count="20">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Completed projects</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__num" data-count="15">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Happy clients</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__num" data-count="6">0</span><span class="stat__plus"></span>
+            <span class="stat__label">Creative disciplines</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">(Selected work)</span>
+          <h2 class="section__title">Featured<br />projects</h2>
+        </div>
+        <div class="work__list">
+          <a href="https://www.jumblesalekenya.com" target="_blank" rel="noopener" class="project reveal">
+            <div class="project__media" data-color="#1d3a2e">
+              <span class="project__index">01</span>
+              <div class="project__visual">JS</div>
+            </div>
+            <div class="project__info">
+              <h3>Jumble Sale</h3>
+              <p>An e-commerce marketplace where users effortlessly sell their products and discover unique finds at affordable prices.</p>
+              <div class="project__tags"><span>E-commerce</span><span>Web Development</span><span>PHP / MySQL</span></div>
+            </div>
+            <span class="project__cta">View project ↗</span>
+          </a>
+
+          <a href="https://www.greenercities.co.ke" target="_blank" rel="noopener" class="project reveal">
+            <div class="project__media" data-color="#14331f">
+              <span class="project__index">02</span>
+              <div class="project__visual">GC</div>
+            </div>
+            <div class="project__info">
+              <h3>Greener Cities</h3>
+              <p>An organization website dedicated to planting and nurturing trees for a healthier, greener future through community reforestation.</p>
+              <div class="project__tags"><span>Organization</span><span>Web Design</span><span>Sustainability</span></div>
+            </div>
+            <span class="project__cta">View project ↗</span>
+          </a>
+
+          <a href="https://github.com/mokay16/mykenyavote" target="_blank" rel="noopener" class="project reveal">
+            <div class="project__media" data-color="#2b2440">
+              <span class="project__index">03</span>
+              <div class="project__visual">MV</div>
+            </div>
+            <div class="project__info">
+              <h3>My Kenya Vote</h3>
+              <p>A web platform that lets citizens vote for their preferred leaders during elections, securely and at their own convenience.</p>
+              <div class="project__tags"><span>Civic Tech</span><span>Full-stack</span><span>Open Source</span></div>
+            </div>
+            <span class="project__cta">View project ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">(Toolbox)</span>
+          <h2 class="section__title">Tools &amp;<br />technologies</h2>
+        </div>
+        <div class="skills__grid">
+          <span class="reveal">JavaScript</span>
+          <span class="reveal">Python</span>
+          <span class="reveal">PHP</span>
+          <span class="reveal">MySQL</span>
+          <span class="reveal">C++</span>
+          <span class="reveal">Kotlin</span>
+          <span class="reveal">HTML &amp; CSS</span>
+          <span class="reveal">WordPress</span>
+          <span class="reveal">Machine Learning</span>
+          <span class="reveal">Photoshop</span>
+          <span class="reveal">Illustrator</span>
+          <span class="reveal">After Effects</span>
+          <span class="reveal">Premiere Pro</span>
+          <span class="reveal">DaVinci Resolve</span>
+          <span class="reveal">Blender</span>
+          <span class="reveal">Cinema4D</span>
+          <span class="reveal">Unreal Engine</span>
+          <span class="reveal">Lightroom</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__head reveal">
+          <span class="eyebrow">(FAQ)</span>
+          <h2 class="section__title">Questions<br />&amp; answers</h2>
+        </div>
+        <div class="faq__list">
+          <div class="faq__item reveal">
+            <button class="faq__q">What services do you offer?<span class="faq__icon"></span></button>
+            <div class="faq__a"><p>I work across software development, graphics design, 3D &amp; motion graphics, photography and videography — often combining them to deliver complete creative solutions.</p></div>
+          </div>
+          <div class="faq__item reveal">
+            <button class="faq__q">What's your tech stack?<span class="faq__icon"></span></button>
+            <div class="faq__a"><p>For development I use JavaScript, PHP, Python, MySQL and C++. For design and motion I rely on the Adobe suite, Blender, Cinema4D and Unreal Engine.</p></div>
+          </div>
+          <div class="faq__item reveal">
+            <button class="faq__q">Are you available for freelance work?<span class="faq__icon"></span></button>
+            <div class="faq__a"><p>Yes — I take on freelance and contract projects in web development, design and visual production. Reach out and let's discuss your idea.</p></div>
+          </div>
+          <div class="faq__item reveal">
+            <button class="faq__q">Where are you based?<span class="faq__icon"></span></button>
+            <div class="faq__a"><p>I'm based in Nairobi, Kenya, and work with clients both locally and remotely worldwide.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section class="cta section" id="contact">
+      <div class="container">
+        <span class="eyebrow reveal">(Contact)</span>
+        <h2 class="cta__title reveal">Let's work<br /><span class="accent">together</span></h2>
+        <a href="mailto:brianmokha6591@gmail.com" class="cta__mail reveal">brianmokha6591@gmail.com</a>
+        <div class="cta__links reveal">
+          <a href="https://www.linkedin.com/in/brian-mokaya-6a32b6241" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/mokay16" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://instagram.com/mo_kay_16" target="_blank" rel="noopener">Instagram</a>
+          <a href="tel:+254719114662">+254 719 114 662</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Brian Mokaya</span>
+      <span>Nairobi, Kenya · P.O. Box 46710-00100</span>
+      <a href="#hero" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
