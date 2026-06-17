@@ -32,16 +32,18 @@ export default function Hero() {
         >
           
 
-          <motion.p className="hero__greet" variants={fadeUp}>Hi, I'm a</motion.p>
+          <div className="hero__copy">
+            <motion.p className="hero__greet" variants={fadeUp}>Hi, I'm a</motion.p>
 
-          <motion.div className="hero__roles" variants={fadeUp}>
-            <Typewriter />
-          </motion.div>
+            <motion.div className="hero__roles" variants={fadeUp}>
+              <Typewriter />
+            </motion.div>
 
-          <motion.p className="hero__sub" variants={fadeUp}>
-            A Nairobi-based creative blending code, design, photography &amp;
-            motion into meaningful digital work.
-          </motion.p>
+            <motion.p className="hero__sub" variants={fadeUp}>
+              A Nairobi-based creative blending code, design, photography &amp;
+              motion into meaningful digital work.
+            </motion.p>
+          </div>
 
           <motion.div className="hero__cta" variants={fadeUp}>
             <a href="#work" className="btn">View my work</a>

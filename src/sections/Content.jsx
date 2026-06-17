@@ -39,9 +39,9 @@ const services = [
 ]
 
 const stats = [
-  [4, '+', 'Years of experience'],
-  [20, '+', 'Completed projects'],
-  [15, '+', 'Happy clients'],
+  [6, '+', 'Years of experience'],
+  [40, '+', 'Completed projects'],
+  [100, '+', 'Happy clients'],
   [6, '', 'Creative disciplines'],
 ]
 
@@ -55,6 +55,31 @@ const faqs = [
 ]
 
 const marqueeItems = ['Software Development', 'Graphics Design', '3D Animation', 'Photography', 'Motion Graphics', 'Videography']
+
+const testimonials = [
+  {
+    quote: 'Brian is professional, reliable and truly understands what a brand needs. He took the time to grasp my vision and delivered work that went far beyond my expectations.',
+    name: 'John Mwangi', role: 'CEO', img: '/work/testimonials/John.png',
+  },
+  {
+    quote: "Brian's eye for creativity is on another level. His videography and photography brought my brand to life — every shot and every edit was crafted with real artistry.",
+    name: 'Mluo', role: 'Artist & Influencer', img: '/work/testimonials/mluo.jpg',
+  },
+  {
+    quote: 'Brian built us a clean, fast and dependable website. His development skills are top-notch and he delivered exactly what we needed, right on time.',
+    name: 'Sammy Kyenzeku', role: 'CEO', img: '/work/testimonials/sammy-kyenzeku.png',
+  },
+  {
+    quote: 'From concept to deployment, Brian handled our web development flawlessly. Solid code, clear communication and a product that simply works.',
+    name: 'Yusuf Jambu', role: 'CEO',
+  },
+  {
+    quote: "Brian's designs gave our campaigns a fresh, professional edge. He's creative, detail-oriented and consistently delivers visuals that get noticed.",
+    name: 'Hawi', role: 'Marketing Director', img: '/work/testimonials/Hawi.png',
+  },
+]
+
+const initials = (name) => name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase()
 
 /* ---------- counter ---------- */
 function Counter({ to }) {
@@ -241,6 +266,51 @@ function Work() {
   )
 }
 
+function TmCard({ t, delay }) {
+  return (
+    <Reveal as="article" className="tm__card" delay={delay}>
+      <div className="tm__stars" aria-hidden="true">{'★★★★★'}</div>
+      <p className="tm__quote">{t.quote}</p>
+      <div className="tm__person">
+        {t.img
+          ? <img className="tm__avatar tm__avatar--img" src={t.img} alt={t.name} loading="lazy" />
+          : <span className="tm__avatar" aria-hidden="true">{initials(t.name)}</span>}
+        <span className="tm__meta">
+          <strong>{t.name}</strong>
+          <span>{t.role}</span>
+        </span>
+      </div>
+    </Reveal>
+  )
+}
+
+function Testimonials() {
+  return (
+    <section className="tm section" id="testimonials">
+      <div className="container">
+        <Reveal className="section__head">
+          <span className="eyebrow">(Testimonials)</span>
+          <h2 className="section__title">What my<br />clients say</h2>
+          <p className="tm__intro">Here's what my clients have shared about working with me.
+            Their trust and satisfaction drive me to keep delivering work that makes an impact.</p>
+        </Reveal>
+        <div className="tm__grid">
+          <TmCard t={testimonials[0]} delay={0} />
+          <TmCard t={testimonials[1]} delay={0.05} />
+          <Reveal className="tm__stat tm__stat--dark" delay={0.1}>
+            <span className="tm__stat-top">I've worked with 100+ happy clients</span>
+            <span className="tm__stat-big">98%</span>
+            <span className="tm__stat-sub">Satisfaction rate</span>
+          </Reveal>
+          <TmCard t={testimonials[2]} delay={0} />
+          <TmCard t={testimonials[3]} delay={0.05} />
+          <TmCard t={testimonials[4]} delay={0.1} />
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function Skills() {
   return (
     <section className="skills section">
@@ -355,6 +425,7 @@ export default function Content() {
       <Services />
       <About />
       <Work />
+      <Testimonials />
       <Skills />
       <Faq />
       <Contact />
